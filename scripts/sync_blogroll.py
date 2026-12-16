@@ -161,16 +161,7 @@ def apply_publication_order():
     lines = []
     for url in ordered:
         link = ANCHOR_RE.search(items[url]).group(0)
-        published = records[url]["published"]
-        if published:
-            value = date.fromisoformat(published + "-01" if len(published) == 7 else published)
-            label = value.strftime("%b %Y") if len(published) == 7 else f"{value.day} {value:%b %Y}"
-            if records[url].get("approximate"):
-                label = "Around " + label
-            stamp = f'<time class="blogroll-date" datetime="{published}">{label}</time>'
-        else:
-            stamp = '<span class="blogroll-date">Undated</span>'
-        lines.append(f"      <li>{link} {stamp}</li>")
+        lines.append(f"      <li>{link}</li>")
     body = "\n".join(lines)
     if body != match.group(2):
         HTML.write_text(page[:match.start(2)] + body + page[match.end(2):])

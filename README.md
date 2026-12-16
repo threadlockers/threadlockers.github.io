@@ -12,7 +12,7 @@
   this file also trigger the sync.
 
 The page, Markdown list, and RSS feed all use newest-first publication order.
-There is no shuffle or featured priority. Dates are shown beside the posts.
+There is no shuffle or featured priority. The page displays links without date labels.
 Month-only dates follow fully dated posts in the same month; posts without a
 confirmed publication date go last. Equal dates keep their existing order.
 
@@ -22,8 +22,8 @@ modification dates, HTTP `Last-Modified`, or the date a URL was added here.
 If metadata is missing, check the author's article, index, or feed and fill in
 `published` in `publication-dates.json` as `YYYY-MM-DD` or `YYYY-MM`, preserving
 the precision the author provides. Keep `published: null` when unconfirmed.
-For an owner-supplied approximate date, set `approximate: true`; the page labels
-it with “Around”. Existing date records are preserved across syncs.
+For an owner-supplied approximate date, set `approximate: true` in the record.
+Existing date records are preserved across syncs.
 
 Run it locally with `python3 scripts/sync_blogroll.py --from md` (or `--from html`).
 The script also updates `blogroll/feed.xml`, an RSS feed of the blogroll links.
