@@ -2,6 +2,8 @@
 
 [My Word Talks to Me: Running a GPT in Microsoft Word](https://angadbasandrai.github.io/blogs/gpt-in-word.html)
 
+[SunLight: Managing KV Cache for Long-Running Agents](https://sachinnchaudhary.github.io/SunLight.html)
+
 [Cutting a MAX30102 Module's Idle Current by 96%](https://sounddrill31.github.io/blog/p/optimizing-power-consumption-for-commonly-available-max30102-modules/)
 
 [Training a Decision Model by Fine-Tuning an LLM](https://rycerz.es/blog/decision-model-sft-llm)
@@ -85,5 +87,3 @@ https://rohith.net/posts/hyperbola-quintessence-in-rust/
 https://de-engineer.github.io/SMT-Solvers/
 
 https://karansaini.com/3d-secure-flawed-otp-handling/
-
-[SunLight: Managing KV Cache for Long-Running Agents](https://sachinnchaudhary.github.io/SunLight.html)

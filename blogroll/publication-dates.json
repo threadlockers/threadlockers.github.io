@@ -180,9 +180,10 @@
     "source": "https://rycerz.es/blog/inside-beam"
   },
   "https://sachinnchaudhary.github.io/SunLight.html": {
+    "approximate": true,
     "checked": "2026-12-16",
-    "evidence": "No publication date in the article or author homepage. SunLight.html was added during a website rewrite on December 4, 2026; this alone does not establish its original publication date.",
-    "published": null,
+    "evidence": "December 2026 placement supplied by the site owner. No exact publication day was provided.",
+    "published": "2026-12",
     "source": "https://sachinnchaudhary.github.io/SunLight.html"
   },
   "https://shoobham84.github.io/REJS/": {

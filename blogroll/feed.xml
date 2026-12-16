@@ -18,6 +18,11 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>SunLight: Managing KV Cache for Long-Running Agents</title>
+      <link>https://sachinnchaudhary.github.io/SunLight.html</link>
+      <guid isPermaLink="true">https://sachinnchaudhary.github.io/SunLight.html</guid>
+    </item>
+    <item>
       <title>Cutting a MAX30102 Module's Idle Current by 96%</title>
       <link>https://sounddrill31.github.io/blog/p/optimizing-power-consumption-for-commonly-available-max30102-modules/</link>
       <guid isPermaLink="true">https://sounddrill31.github.io/blog/p/optimizing-power-consumption-for-commonly-available-max30102-modules/</guid>
@@ -264,11 +269,6 @@
       <link>https://karansaini.com/3d-secure-flawed-otp-handling/</link>
       <guid isPermaLink="true">https://karansaini.com/3d-secure-flawed-otp-handling/</guid>
       <pubDate>Sat, 24 Aug 2019 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>SunLight: Managing KV Cache for Long-Running Agents</title>
-      <link>https://sachinnchaudhary.github.io/SunLight.html</link>
-      <guid isPermaLink="true">https://sachinnchaudhary.github.io/SunLight.html</guid>
     </item>
   </channel>
 </rss>
