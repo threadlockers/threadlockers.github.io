@@ -11,7 +11,10 @@ live in blogroll/publication-dates.json. HTML, Markdown, and RSS use newest-firs
 publication order, with undated entries last.
 """
 import argparse
+import base64
+import functools
 import html
+import http.client
 import json
 import re
 import sys
@@ -200,11 +203,18 @@ def fetch(url, limit=None):
         return resp.read(limit)
 
 
-def fetch_title(url):
+@functools.cache
+def fetch_page(url):
     try:
-        page = fetch(url, 512 * 1024).decode("utf-8", "replace")
+        return fetch(url, 512 * 1024).decode("utf-8", "replace")
     except (urllib.error.URLError, TimeoutError, ValueError) as e:
         print(f"warning: could not fetch {url}: {e}", file=sys.stderr)
+        return None
+
+
+def fetch_title(url):
+    page = fetch_page(url)
+    if page is None:
         return url
     for pattern in (r'<meta[^>]+property="og:title"[^>]+content="([^"]*)"',
                     r"<title[^>]*>(.*?)</title>"):
@@ -215,18 +225,54 @@ def fetch_title(url):
     return url
 
 
+ICON_TYPES = {"image/png": "png", "image/svg+xml": "svg", "image/gif": "gif",
+              "image/x-icon": "ico", "image/vnd.microsoft.icon": "ico",
+              "image/jpeg": "jpg", "image/webp": "webp"}
+
+
+class IconParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.hrefs = []
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "link" and "icon" in (attrs.get("rel") or "").lower().split() and attrs.get("href"):
+            self.hrefs.append(attrs["href"].strip())
+
+
+def fetch_icon(href):
+    """Return (content type, bytes) for an icon URL or data: URI."""
+    if href.startswith("data:"):
+        meta, _, payload = href[5:].partition(",")
+        data = (base64.b64decode(payload) if meta.endswith(";base64")
+                else urllib.parse.unquote_to_bytes(payload))
+        return meta.split(";")[0].lower(), data
+    req = urllib.request.Request(href, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        return resp.headers.get_content_type(), resp.read()
+
+
 def favicon_for(url):
     host = urllib.parse.urlsplit(url).hostname
-    for name in (f"{host}.png", f"{host}.svg"):
-        if (FAVICONS / name).exists():
-            return name
-    api = f"https://www.google.com/s2/favicons?domain={host}&sz=32"
-    try:
-        (FAVICONS / f"{host}.png").write_bytes(fetch(api))
-        return f"{host}.png"
-    except (urllib.error.URLError, TimeoutError) as e:
-        print(f"warning: no favicon for {host} ({e}); using link.svg", file=sys.stderr)
-        return "link.svg"
+    for ext in ("png", "svg", "ico", "gif", "jpg", "webp"):
+        if (FAVICONS / f"{host}.{ext}").exists():
+            return f"{host}.{ext}"
+    parser = IconParser()
+    parser.feed(fetch_page(url) or "")
+    hrefs = [h if h.startswith("data:") else urllib.parse.urljoin(url, h) for h in parser.hrefs]
+    hrefs += [urllib.parse.urljoin(url, "/favicon.ico"),
+              f"https://www.google.com/s2/favicons?domain={host}&sz=32"]
+    for href in hrefs:
+        try:
+            kind, data = fetch_icon(href)
+        except (OSError, ValueError, http.client.HTTPException):
+            continue
+        if kind in ICON_TYPES and data:
+            (FAVICONS / f"{host}.{ICON_TYPES[kind]}").write_bytes(data)
+            return f"{host}.{ICON_TYPES[kind]}"
+    print(f"warning: no favicon for {host}; using link.svg", file=sys.stderr)
+    return "link.svg"
 
 
 def new_item(url, title):

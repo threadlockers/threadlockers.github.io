@@ -115,5 +115,32 @@ class SyncTests(unittest.TestCase):
         self.assertEqual(records["https://example.com/old"], self.records["https://example.com/old"])
 
 
+class FaviconTests(unittest.TestCase):
+    def test_site_icon_wins_and_html_responses_are_skipped(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.addCleanup(sync.fetch_page.cache_clear)
+        routes = {"https://a.example/post": ("text/html", b'<link rel="shortcut icon" href="/missing.png">'),
+                  "https://a.example/favicon.ico": ("text/html", b"<html>soft 404</html>"),
+                  "https://www.google.com/s2/favicons?domain=a.example&sz=32": ("image/png", b"PNG")}
+
+        def urlopen(req, timeout=None):
+            if req.full_url not in routes:
+                raise sync.urllib.error.HTTPError(req.full_url, 404, "Not Found", {}, None)
+            kind, body = routes[req.full_url]
+            response = unittest.mock.MagicMock()
+            response.__enter__.return_value = response
+            response.headers.get_content_type.return_value = kind
+            response.read.return_value = body
+            return response
+
+        with patch.object(sync, "FAVICONS", Path(temp.name)), \
+                patch.object(sync.urllib.request, "urlopen", side_effect=urlopen):
+            self.assertEqual(sync.favicon_for("https://a.example/post"), "a.example.png")
+            routes["https://b.example/"] = ("text/html", b'<link rel="icon" href="data:image/svg+xml,%3Csvg%2F%3E">')
+            self.assertEqual(sync.favicon_for("https://b.example/"), "b.example.svg")
+            self.assertEqual((Path(temp.name) / "b.example.svg").read_bytes(), b"<svg/>")
+
+
 if __name__ == "__main__":
     unittest.main()
