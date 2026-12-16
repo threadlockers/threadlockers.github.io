@@ -67,3 +67,23 @@ https://karansaini.com/3d-secure-flawed-otp-handling/
 [On handling 1.2M requests on a short notice](https://ahhyoushh.github.io/betjee/)
 
 [Inside Beam: Reading a 501B MoE one expert at a time](https://rycerz.es/blog/inside-beam)
+
+[DocScanner, Unwarped: Rebuilding the Training Code on a Laptop](https://ved-in.github.io/writings/docscanner-training/)
+
+[My Word Talks to Me: Running a GPT in Microsoft Word](https://angadbasandrai.github.io/blogs/gpt-in-word.html)
+
+[NEMATICA: What Makes a Real Brain Different from an Artificial One?](https://nematica.weptune.dev/)
+
+[SunLight: Managing KV Cache for Long-Running Agents](https://sachinnchaudhary.github.io/SunLight.html)
+
+[Training a Decision Model by Fine-Tuning an LLM](https://rycerz.es/blog/decision-model-sft-llm)
+
+[DeepSeek V3 in 190 Lines of Pure JAX](https://vaibhaav.in/writing/deepseek-v3-jax/)
+
+[Next-Concept Modeling Explained](https://arneshbanerjee.dev/blog/next-concept-modeling.html)
+
+[TypeScript's Type System Is More Powerful Than You Probably Know](https://abhigyan.dev/~/posts/typescript-types)
+
+[Cutting a MAX30102 Module's Idle Current by 96%](https://sounddrill31.github.io/blog/p/optimizing-power-consumption-for-commonly-available-max30102-modules/)
+
+[Bad Apple!! Running on My CHIP-8 Emulator](https://syswraith.com/blogs/bad-apple-but-its-running-on-my-chip-8-emulator/)

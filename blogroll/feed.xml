@@ -6,6 +6,56 @@
     <description>Things our community played with.</description>
     <atom:link href="https://threadlocked.xyz/blogroll/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Bad Apple!! Running on My CHIP-8 Emulator</title>
+      <link>https://syswraith.com/blogs/bad-apple-but-its-running-on-my-chip-8-emulator/</link>
+      <guid isPermaLink="true">https://syswraith.com/blogs/bad-apple-but-its-running-on-my-chip-8-emulator/</guid>
+    </item>
+    <item>
+      <title>Cutting a MAX30102 Module's Idle Current by 96%</title>
+      <link>https://sounddrill31.github.io/blog/p/optimizing-power-consumption-for-commonly-available-max30102-modules/</link>
+      <guid isPermaLink="true">https://sounddrill31.github.io/blog/p/optimizing-power-consumption-for-commonly-available-max30102-modules/</guid>
+    </item>
+    <item>
+      <title>TypeScript's Type System Is More Powerful Than You Probably Know</title>
+      <link>https://abhigyan.dev/~/posts/typescript-types</link>
+      <guid isPermaLink="true">https://abhigyan.dev/~/posts/typescript-types</guid>
+    </item>
+    <item>
+      <title>Next-Concept Modeling Explained</title>
+      <link>https://arneshbanerjee.dev/blog/next-concept-modeling.html</link>
+      <guid isPermaLink="true">https://arneshbanerjee.dev/blog/next-concept-modeling.html</guid>
+    </item>
+    <item>
+      <title>DeepSeek V3 in 190 Lines of Pure JAX</title>
+      <link>https://vaibhaav.in/writing/deepseek-v3-jax/</link>
+      <guid isPermaLink="true">https://vaibhaav.in/writing/deepseek-v3-jax/</guid>
+    </item>
+    <item>
+      <title>Training a Decision Model by Fine-Tuning an LLM</title>
+      <link>https://rycerz.es/blog/decision-model-sft-llm</link>
+      <guid isPermaLink="true">https://rycerz.es/blog/decision-model-sft-llm</guid>
+    </item>
+    <item>
+      <title>SunLight: Managing KV Cache for Long-Running Agents</title>
+      <link>https://sachinnchaudhary.github.io/SunLight.html</link>
+      <guid isPermaLink="true">https://sachinnchaudhary.github.io/SunLight.html</guid>
+    </item>
+    <item>
+      <title>NEMATICA: What Makes a Real Brain Different from an Artificial One?</title>
+      <link>https://nematica.weptune.dev/</link>
+      <guid isPermaLink="true">https://nematica.weptune.dev/</guid>
+    </item>
+    <item>
+      <title>My Word Talks to Me: Running a GPT in Microsoft Word</title>
+      <link>https://angadbasandrai.github.io/blogs/gpt-in-word.html</link>
+      <guid isPermaLink="true">https://angadbasandrai.github.io/blogs/gpt-in-word.html</guid>
+    </item>
+    <item>
+      <title>DocScanner, Unwarped: Rebuilding the Training Code on a Laptop</title>
+      <link>https://ved-in.github.io/writings/docscanner-training/</link>
+      <guid isPermaLink="true">https://ved-in.github.io/writings/docscanner-training/</guid>
+    </item>
+    <item>
       <title>Inside Beam: Reading a 501B MoE one expert at a time</title>
       <link>https://rycerz.es/blog/inside-beam</link>
       <guid isPermaLink="true">https://rycerz.es/blog/inside-beam</guid>
