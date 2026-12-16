@@ -1,0 +1,272 @@
+{
+  "https://abhigyan.dev/~/posts/typescript-types": {
+    "checked": "2026-12-16",
+    "evidence": "Article publication time element: datetime=\"2026-11-08\".",
+    "published": "2026-11-08",
+    "source": "https://abhigyan.dev/~/posts/typescript-types"
+  },
+  "https://ahhyoushh.github.io/betjee/": {
+    "checked": "2026-12-16",
+    "evidence": "article:published_time: 2026-03-01.",
+    "published": "2026-03-01",
+    "source": "https://ahhyoushh.github.io/betjee/"
+  },
+  "https://angadbasandrai.github.io/blogs/gpt-in-word.html": {
+    "checked": "2026-12-16",
+    "evidence": "Article publication time element: datetime=\"2026-12-09\".",
+    "published": "2026-12-09",
+    "source": "https://angadbasandrai.github.io/blogs/gpt-in-word.html"
+  },
+  "https://arneshbanerjee.dev/blog/kimi-k3-for-all.html": {
+    "checked": "2026-12-16",
+    "evidence": "Article header and author writing index both give Aug 2026; no day is specified.",
+    "published": "2026-08",
+    "source": "https://arneshbanerjee.dev/blog/kimi-k3-for-all.html"
+  },
+  "https://arneshbanerjee.dev/blog/next-concept-modeling.html": {
+    "checked": "2026-12-16",
+    "evidence": "Article header and author writing index give Nov 2026; no day is specified.",
+    "published": "2026-11",
+    "source": "https://arneshbanerjee.dev/blog/next-concept-modeling.html"
+  },
+  "https://blog.podman.io/2025/12/wrestling-with-netlink-adding-conntrack-support-to-podman-as-an-lfx-mentee/": {
+    "checked": "2026-12-16",
+    "evidence": "article:published_time: 2025-12-12T17:39:18+00:00.",
+    "published": "2025-12-12",
+    "source": "https://blog.podman.io/2025/12/wrestling-with-netlink-adding-conntrack-support-to-podman-as-an-lfx-mentee/"
+  },
+  "https://blogs.pwnedby.me/blog/hacking-a-multi-billion-dollars-company/": {
+    "checked": "2026-12-16",
+    "evidence": "Article byline: September 20, 2026.",
+    "published": "2026-09-20",
+    "source": "https://blogs.pwnedby.me/blog/hacking-a-multi-billion-dollars-company/"
+  },
+  "https://codeberg.org/aspizu/aspizu.github.io/src/branch/main/tuples-considered-harmful.txt": {
+    "checked": "2026-12-16",
+    "evidence": "Dated signature at the end of the original text: Sun, Jul 13, 2025.",
+    "published": "2025-07-13",
+    "source": "https://codeberg.org/aspizu/aspizu.github.io/raw/branch/main/tuples-considered-harmful.txt"
+  },
+  "https://datavorous.com/writing/demoscener/": {
+    "checked": "2026-12-16",
+    "evidence": "Article header: October 31, 2026.",
+    "published": "2026-10-31",
+    "source": "https://datavorous.com/writing/demoscener/"
+  },
+  "https://datavorous.github.io/blog/unvibecodable.html": {
+    "checked": "2026-12-16",
+    "evidence": "Article header at its new canonical URL: September 19, 2026.",
+    "published": "2026-09-19",
+    "source": "https://datavorous.com/writing/unvibecodable/"
+  },
+  "https://datavorous.github.io/writing/qairt/index.html": {
+    "checked": "2026-12-16",
+    "evidence": "Article header: June 19, 2026.",
+    "published": "2026-06-19",
+    "source": "https://datavorous.com/writing/qairt/index.html"
+  },
+  "https://de-engineer.github.io/SMT-Solvers/": {
+    "checked": "2026-12-16",
+    "evidence": "article:published_time: 2022-08-03T05:00:00+00:00.",
+    "published": "2022-08-03",
+    "source": "https://de-engineer.github.io/SMT-Solvers/"
+  },
+  "https://epestr.com/blog/reverse-engineering-a-commercial-spatial-audio-effect/": {
+    "checked": "2026-12-16",
+    "evidence": "Article publication time element: datetime=\"2026-10-10\".",
+    "published": "2026-10-10",
+    "source": "https://epestr.com/blog/reverse-engineering-a-commercial-spatial-audio-effect/"
+  },
+  "https://epestr.com/blog/writing-a-ray-tracer-in-brainfuck/": {
+    "checked": "2026-12-16",
+    "evidence": "Article publication time element: datetime=\"2026-09-24\".",
+    "published": "2026-09-24",
+    "source": "https://epestr.com/blog/writing-a-ray-tracer-in-brainfuck/"
+  },
+  "https://karansaini.com/3d-secure-flawed-otp-handling/": {
+    "checked": "2026-12-16",
+    "evidence": "article:published_time: 2019-08-24T22:20:21+00:00.",
+    "published": "2019-08-24",
+    "source": "https://karansaini.com/3d-secure-flawed-otp-handling/"
+  },
+  "https://karansaini.com/mmi-android/": {
+    "checked": "2026-12-16",
+    "evidence": "article:published_time: 2026-10-09T14:05:00+00:00.",
+    "published": "2026-10-09",
+    "source": "https://karansaini.com/mmi-android/"
+  },
+  "https://mooofin.github.io/portfolio/blog/risc-v-hypervisor.html": {
+    "checked": "2026-12-16",
+    "evidence": "Article JSON-LD datePublished: 2026-11-21.",
+    "published": "2026-11-21",
+    "source": "https://mooofin.github.io/portfolio/blog/risc-v-hypervisor.html"
+  },
+  "https://mooofin.github.io/portfolio/blog/shackleton-llvm-gp.html": {
+    "checked": "2026-12-16",
+    "evidence": "Article JSON-LD datePublished: 2026-05-30.",
+    "published": "2026-05-30",
+    "source": "https://mooofin.github.io/portfolio/blog/shackleton-llvm-gp.html"
+  },
+  "https://mukesh.0xc84.fyi/blog/lambda-calculus.html": {
+    "checked": "2026-12-16",
+    "evidence": "Author blog index JSON for /blog/lambda-calculus.html: date June 06, 2026, draft false.",
+    "published": "2026-06-06",
+    "source": "https://mukesh.0xc84.fyi/public/data/blogs.json"
+  },
+  "https://namishh.com/blog/devlogs/planet/": {
+    "checked": "2026-12-16",
+    "evidence": "Article header: 14 April 2025.",
+    "published": "2025-04-14",
+    "source": "https://namishh.com/blog/devlogs/planet/"
+  },
+  "https://namishh.com/blog/talks/development/": {
+    "checked": "2026-12-16",
+    "evidence": "Article header: 1 Jan 2025.",
+    "published": "2025-01-01",
+    "source": "https://namishh.com/blog/talks/development/"
+  },
+  "https://nematica.weptune.dev/": {
+    "checked": "2026-12-16",
+    "evidence": "Author project index lists NEMATICA with November 21, 2026 as its start date; the matching research entry is also dated November 21, 2026.",
+    "published": "2026-11-21",
+    "source": "https://www.weptune.dev/projects"
+  },
+  "https://news.ycombinator.com/item?id=44026799": {
+    "checked": "2026-12-16",
+    "evidence": "Original Hacker News submission timestamp: 2025-05-19T05:51:02.",
+    "published": "2025-05-19",
+    "source": "https://news.ycombinator.com/item?id=44026799"
+  },
+  "https://news.ycombinator.com/item?id=47014500": {
+    "checked": "2026-12-16",
+    "evidence": "Original Hacker News submission timestamp: 2026-02-14T13:47:44.",
+    "published": "2026-02-14",
+    "source": "https://news.ycombinator.com/item?id=47014500"
+  },
+  "https://ni5arga.com/blog/posts/hacking-cbse/": {
+    "checked": "2026-12-16",
+    "evidence": "Article header: May 22, 2026. Earlier vulnerability-discovery dates are not the publication date.",
+    "published": "2026-05-22",
+    "source": "https://ni5arga.com/blog/posts/hacking-cbse/"
+  },
+  "https://ni5arga.com/blog/posts/hacking-ccd/": {
+    "checked": "2026-12-16",
+    "evidence": "Article header: July 18, 2026.",
+    "published": "2026-07-18",
+    "source": "https://ni5arga.com/blog/posts/hacking-ccd/"
+  },
+  "https://nolawz.xyz/blog/osdev/": {
+    "checked": "2026-12-16",
+    "evidence": "article:published_time: 2026-05-11T00:00:00.000Z.",
+    "published": "2026-05-11",
+    "source": "https://nolawz.xyz/blog/osdev/"
+  },
+  "https://rohith.net/posts/hyperbola-quintessence-in-rust/": {
+    "checked": "2026-12-16",
+    "evidence": "article:published_time: 2022-10-18T21:53:57+05:30.",
+    "published": "2022-10-18",
+    "source": "https://rohith.net/posts/hyperbola-quintessence-in-rust/"
+  },
+  "https://rycerz.es/blog/decision-model-sft-llm": {
+    "checked": "2026-12-16",
+    "evidence": "Article JSON-LD datePublished: 2026-11-28.",
+    "published": "2026-11-28",
+    "source": "https://rycerz.es/blog/decision-model-sft-llm"
+  },
+  "https://rycerz.es/blog/inside-beam": {
+    "checked": "2026-12-16",
+    "evidence": "Article JSON-LD datePublished: 2026-10-30.",
+    "published": "2026-10-30",
+    "source": "https://rycerz.es/blog/inside-beam"
+  },
+  "https://sachinnchaudhary.github.io/SunLight.html": {
+    "checked": "2026-12-16",
+    "evidence": "No publication date in the article or author homepage. SunLight.html was added during a website rewrite on December 4, 2026; this alone does not establish its original publication date.",
+    "published": null,
+    "source": "https://sachinnchaudhary.github.io/SunLight.html"
+  },
+  "https://shoobham84.github.io/REJS/": {
+    "checked": "2026-12-16",
+    "evidence": "No publication date in the article, author homepage, or article source. The source was drafted across several commits in August 2026; commit timestamps do not establish the release date.",
+    "published": null,
+    "source": "https://shoobham84.github.io/REJS/"
+  },
+  "https://sounddrill31.github.io/blog/p/optimizing-power-consumption-for-commonly-available-max30102-modules/": {
+    "checked": "2026-12-16",
+    "evidence": "article:published_time: 2026-11-29T17:13:17+00:00.",
+    "published": "2026-11-29",
+    "source": "https://sounddrill31.github.io/blog/p/optimizing-power-consumption-for-commonly-available-max30102-modules/"
+  },
+  "https://syswraith.com/blogs/bad-apple-but-its-running-on-my-chip-8-emulator/": {
+    "checked": "2026-12-16",
+    "evidence": "article:published_time: 2026-07-05T00:00:00.000Z.",
+    "published": "2026-07-05",
+    "source": "https://syswraith.com/blogs/bad-apple-but-its-running-on-my-chip-8-emulator/"
+  },
+  "https://vaibhaav.in/writing/deepseek-v3-jax/": {
+    "checked": "2026-12-16",
+    "evidence": "Article header and author writing index give November 2026; no day is specified.",
+    "published": "2026-11",
+    "source": "https://vaibhaav.in/writing/deepseek-v3-jax/"
+  },
+  "https://ved-in.github.io/writings/docscanner-training/": {
+    "checked": "2026-12-16",
+    "evidence": "article:published_time: 2026-12-15T00:00:00.000Z.",
+    "published": "2026-12-15",
+    "source": "https://ved-in.github.io/writings/docscanner-training/"
+  },
+  "https://www.anishfn.ink/writing/shapeshift": {
+    "checked": "2026-12-16",
+    "evidence": "article:published_time: 2026-09-23.",
+    "published": "2026-09-23",
+    "source": "https://www.anishfn.ink/writing/shapeshift"
+  },
+  "https://www.anishfn.ink/writing/the-watermark-hiding-inside-claude-s-words": {
+    "checked": "2026-12-16",
+    "evidence": "article:published_time: 2026-08-17.",
+    "published": "2026-08-17",
+    "source": "https://www.anishfn.ink/writing/the-watermark-hiding-inside-claude-s-words"
+  },
+  "https://www.axisspri.me/plasma/blog/jaam_solver_gauntlet_blog_draft_updated": {
+    "checked": "2026-12-16",
+    "evidence": "article:published_time: 2026-09-30.",
+    "published": "2026-09-30",
+    "source": "https://www.axisspri.me/plasma/blog/jaam_solver_gauntlet_blog_draft_updated"
+  },
+  "https://www.axisspri.me/plasma/blog/my-journey-with-the-dell-venue-7-native-linux": {
+    "checked": "2026-12-16",
+    "evidence": "article:published_time: 2026-10-05.",
+    "published": "2026-10-05",
+    "source": "https://www.axisspri.me/plasma/blog/my-journey-with-the-dell-venue-7-native-linux"
+  },
+  "https://www.lesswrong.com/posts/T64JQFZ5NwSzx4mJu/unsupervised-discovery-of-steering-vectors": {
+    "checked": "2026-12-16",
+    "evidence": "LessWrong article byline: 11th Mar 2026.",
+    "published": "2026-03-11",
+    "source": "https://www.lesswrong.com/posts/T64JQFZ5NwSzx4mJu/unsupervised-discovery-of-steering-vectors"
+  },
+  "https://www.nexxel.dev/blog/code-chunk": {
+    "checked": "2026-12-16",
+    "evidence": "article:published_time: December 27, 2025.",
+    "published": "2025-12-27",
+    "source": "https://www.nexxel.dev/blog/code-chunk"
+  },
+  "https://www.weptune.dev/maths/heavens-gate": {
+    "checked": "2026-12-16",
+    "evidence": "Article byline: October 25, 2026.",
+    "published": "2026-10-25",
+    "source": "https://www.weptune.dev/maths/heavens-gate"
+  },
+  "https://x.com/thatmagicalcat_/status/2050139356225253672": {
+    "checked": "2026-12-16",
+    "evidence": "article:published_time: 2026-05-01T09:04:46.000Z.",
+    "published": "2026-05-01",
+    "source": "https://x.com/thatmagicalcat_/status/2050139356225253672"
+  },
+  "https://zahintapadar.github.io/blog/building-a-black-hole-simulator/": {
+    "checked": "2026-12-16",
+    "evidence": "article:published_time: 2026-10-23.",
+    "published": "2026-10-23",
+    "source": "https://zahintapadar.github.io/blog/building-a-black-hole-simulator/"
+  }
+}

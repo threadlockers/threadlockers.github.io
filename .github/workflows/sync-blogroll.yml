@@ -6,6 +6,10 @@ on:
     paths:
       - blogroll/index.md
       - blogroll/index.html
+      - blogroll/publication-dates.json
+      - scripts/sync_blogroll.py
+      - scripts/test_sync_blogroll.py
+      - .github/workflows/sync-blogroll.yml
   workflow_dispatch:
     inputs:
       source:
@@ -51,6 +55,9 @@ jobs:
           else
             echo "from=html" >> "$GITHUB_OUTPUT"
           fi
+
+      - name: Test blogroll sync
+        run: python3 -m unittest discover -s scripts -p 'test_*.py'
 
       - name: Sync
         run: python3 scripts/sync_blogroll.py --from ${{ steps.source.outputs.from }}
