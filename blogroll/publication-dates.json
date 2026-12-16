@@ -41,6 +41,12 @@
     "published": "2026-09-20",
     "source": "https://blogs.pwnedby.me/blog/hacking-a-multi-billion-dollars-company/"
   },
+  "https://chiroyce.dev/blog/airshark": {
+    "checked": "2026-12-16",
+    "evidence": "article:published_time: 2026-12-16.",
+    "published": "2026-12-16",
+    "source": "https://chiroyce.dev/blog/airshark"
+  },
   "https://codeberg.org/aspizu/aspizu.github.io/src/branch/main/tuples-considered-harmful.txt": {
     "checked": "2026-12-16",
     "evidence": "Dated signature at the end of the original text: Sun, Jul 13, 2025.",

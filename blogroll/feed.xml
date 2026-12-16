@@ -6,6 +6,12 @@
     <description>Things our community played with.</description>
     <atom:link href="https://threadlocked.xyz/blogroll/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>AirShark: Hopping WiFi Channels When macOS Lies About It</title>
+      <link>https://chiroyce.dev/blog/airshark</link>
+      <guid isPermaLink="true">https://chiroyce.dev/blog/airshark</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>DocScanner, Unwarped: Rebuilding the Training Code on a Laptop</title>
       <link>https://ved-in.github.io/writings/docscanner-training/</link>
       <guid isPermaLink="true">https://ved-in.github.io/writings/docscanner-training/</guid>
