@@ -10,6 +10,8 @@
 
 [NEMATICA: What Makes a Real Brain Different from an Artificial One?](https://nematica.weptune.dev/)
 
+[Hacking 4,000 Hospitals](https://rylenanil.com/posts/cdac-esushrut-session-token.html)
+
 [TypeScript's Type System Is More Powerful Than You Probably Know](https://abhigyan.dev/~/posts/typescript-types)
 
 [DeepSeek V3 in 190 Lines of Pure JAX](https://vaibhaav.in/writing/deepseek-v3-jax/)
