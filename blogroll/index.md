@@ -1,3 +1,5 @@
+[AirShark: Hopping WiFi Channels When macOS Lies About It](https://chiroyce.dev/blog/airshark)
+
 [DocScanner, Unwarped: Rebuilding the Training Code on a Laptop](https://ved-in.github.io/writings/docscanner-training/)
 
 [My Word Talks to Me: Running a GPT in Microsoft Word](https://angadbasandrai.github.io/blogs/gpt-in-word.html)
