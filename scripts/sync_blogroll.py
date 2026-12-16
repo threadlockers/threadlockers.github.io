@@ -165,6 +165,8 @@ def apply_publication_order():
         if published:
             value = date.fromisoformat(published + "-01" if len(published) == 7 else published)
             label = value.strftime("%b %Y") if len(published) == 7 else f"{value.day} {value:%b %Y}"
+            if records[url].get("approximate"):
+                label = "Around " + label
             stamp = f'<time class="blogroll-date" datetime="{published}">{label}</time>'
         else:
             stamp = '<span class="blogroll-date">Undated</span>'

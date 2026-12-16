@@ -186,9 +186,10 @@
     "source": "https://sachinnchaudhary.github.io/SunLight.html"
   },
   "https://shoobham84.github.io/REJS/": {
+    "approximate": true,
     "checked": "2026-12-16",
-    "evidence": "No publication date in the article, author homepage, or article source. The source was drafted across several commits in August 2026; commit timestamps do not establish the release date.",
-    "published": null,
+    "evidence": "Approximate September 2026 placement requested by the site owner. The article does not state an exact publication date.",
+    "published": "2026-09",
     "source": "https://shoobham84.github.io/REJS/"
   },
   "https://sounddrill31.github.io/blog/p/optimizing-power-consumption-for-commonly-available-max30102-modules/": {

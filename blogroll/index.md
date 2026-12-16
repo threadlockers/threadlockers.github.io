@@ -40,6 +40,8 @@ https://blogs.pwnedby.me/blog/hacking-a-multi-billion-dollars-company/
 
 https://datavorous.github.io/blog/unvibecodable.html
 
+https://shoobham84.github.io/REJS/
+
 https://www.anishfn.ink/writing/the-watermark-hiding-inside-claude-s-words
 
 https://arneshbanerjee.dev/blog/kimi-k3-for-all.html
@@ -83,7 +85,5 @@ https://rohith.net/posts/hyperbola-quintessence-in-rust/
 https://de-engineer.github.io/SMT-Solvers/
 
 https://karansaini.com/3d-secure-flawed-otp-handling/
-
-https://shoobham84.github.io/REJS/
 
 [SunLight: Managing KV Cache for Long-Running Agents](https://sachinnchaudhary.github.io/SunLight.html)

@@ -22,7 +22,8 @@ modification dates, HTTP `Last-Modified`, or the date a URL was added here.
 If metadata is missing, check the author's article, index, or feed and fill in
 `published` in `publication-dates.json` as `YYYY-MM-DD` or `YYYY-MM`, preserving
 the precision the author provides. Keep `published: null` when unconfirmed.
-Existing date records are preserved across syncs.
+For an owner-supplied approximate date, set `approximate: true`; the page labels
+it with “Around”. Existing date records are preserved across syncs.
 
 Run it locally with `python3 scripts/sync_blogroll.py --from md` (or `--from html`).
 The script also updates `blogroll/feed.xml`, an RSS feed of the blogroll links.
