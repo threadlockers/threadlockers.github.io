@@ -35,12 +35,6 @@
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>RISC-V H-Extension: The Only Hypervisor Spec You Can Read at Lunch</title>
-      <link>https://mooofin.github.io/portfolio/blog/risc-v-hypervisor.html</link>
-      <guid isPermaLink="true">https://mooofin.github.io/portfolio/blog/risc-v-hypervisor.html</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>NEMATICA: What Makes a Real Brain Different from an Artificial One?</title>
       <link>https://nematica.weptune.dev/</link>
       <guid isPermaLink="true">https://nematica.weptune.dev/</guid>
@@ -99,18 +93,6 @@
       <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Getting the Penguin on a Clover Field</title>
-      <link>https://www.axisspri.me/plasma/blog/my-journey-with-the-dell-venue-7-native-linux</link>
-      <guid isPermaLink="true">https://www.axisspri.me/plasma/blog/my-journey-with-the-dell-venue-7-native-linux</guid>
-      <pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Story of How I bungled through a Demo and Ricocheted Between Debugging EM Solvers(and found a few bugs too!)</title>
-      <link>https://www.axisspri.me/plasma/blog/jaam_solver_gauntlet_blog_draft_updated</link>
-      <guid isPermaLink="true">https://www.axisspri.me/plasma/blog/jaam_solver_gauntlet_blog_draft_updated</guid>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Writing a ray tracer in Brainfuck</title>
       <link>https://epestr.com/blog/writing-a-ray-tracer-in-brainfuck/</link>
       <guid isPermaLink="true">https://epestr.com/blog/writing-a-ray-tracer-in-brainfuck/</guid>
@@ -146,6 +128,12 @@
       <pubDate>Mon, 17 Aug 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Dynamic Analysis of VEH Dispatch and Exception-Context RIP Modification Using ROP Gadgets in ntdll.dll</title>
+      <link>https://mooofin.github.io/portfolio/blog/vehguard.html</link>
+      <guid isPermaLink="true">https://mooofin.github.io/portfolio/blog/vehguard.html</guid>
+      <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>How I pretrained a 1B Kimi K3 model on an H100 for three weeks</title>
       <link>https://arneshbanerjee.dev/blog/kimi-k3-for-all.html</link>
       <guid isPermaLink="true">https://arneshbanerjee.dev/blog/kimi-k3-for-all.html</guid>
@@ -163,6 +151,12 @@
       <pubDate>Sun, 05 Jul 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>s4nct1m0ny - macOS DFIR report</title>
+      <link>https://mooofin.github.io/portfolio/blog/s4nct1m0ny.html</link>
+      <guid isPermaLink="true">https://mooofin.github.io/portfolio/blog/s4nct1m0ny.html</guid>
+      <pubDate>Fri, 26 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Reverse engineering the Qualcomm NPU compiler</title>
       <link>https://datavorous.github.io/writing/qairt/index.html</link>
       <guid isPermaLink="true">https://datavorous.github.io/writing/qairt/index.html</guid>
@@ -173,12 +167,6 @@
       <link>https://mukesh.0xc84.fyi/blog/lambda-calculus.html</link>
       <guid isPermaLink="true">https://mukesh.0xc84.fyi/blog/lambda-calculus.html</guid>
       <pubDate>Sat, 06 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Breeding Better Binaries: Shackleton and the Case for Evolutionary Optimizations in LLVM</title>
-      <link>https://mooofin.github.io/portfolio/blog/shackleton-llvm-gp.html</link>
-      <guid isPermaLink="true">https://mooofin.github.io/portfolio/blog/shackleton-llvm-gp.html</guid>
-      <pubDate>Sat, 30 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Exposing Critical Vulnerabilities in CBSE’s On-Screen Marking Portal: From Authentication Bypass to Full Account Takeover</title>

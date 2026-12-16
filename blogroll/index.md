@@ -8,8 +8,6 @@
 
 [Training a Decision Model by Fine-Tuning an LLM](https://rycerz.es/blog/decision-model-sft-llm)
 
-https://mooofin.github.io/portfolio/blog/risc-v-hypervisor.html
-
 [NEMATICA: What Makes a Real Brain Different from an Artificial One?](https://nematica.weptune.dev/)
 
 [TypeScript's Type System Is More Powerful Than You Probably Know](https://abhigyan.dev/~/posts/typescript-types)
@@ -30,10 +28,6 @@ https://epestr.com/blog/reverse-engineering-a-commercial-spatial-audio-effect/
 
 https://karansaini.com/mmi-android/
 
-https://www.axisspri.me/plasma/blog/my-journey-with-the-dell-venue-7-native-linux
-
-https://www.axisspri.me/plasma/blog/jaam_solver_gauntlet_blog_draft_updated
-
 https://epestr.com/blog/writing-a-ray-tracer-in-brainfuck/
 
 https://www.anishfn.ink/writing/shapeshift
@@ -46,17 +40,19 @@ https://shoobham84.github.io/REJS/
 
 https://www.anishfn.ink/writing/the-watermark-hiding-inside-claude-s-words
 
+[Dynamic Analysis of VEH Dispatch and Exception-Context RIP Modification Using ROP Gadgets in ntdll.dll](https://mooofin.github.io/portfolio/blog/vehguard.html)
+
 https://arneshbanerjee.dev/blog/kimi-k3-for-all.html
 
 https://ni5arga.com/blog/posts/hacking-ccd/
 
 [Bad Apple!! Running on My CHIP-8 Emulator](https://syswraith.com/blogs/bad-apple-but-its-running-on-my-chip-8-emulator/)
 
+[s4nct1m0ny - macOS DFIR report](https://mooofin.github.io/portfolio/blog/s4nct1m0ny.html)
+
 https://datavorous.github.io/writing/qairt/index.html
 
 [A Primer on Lambda Calculus](https://mukesh.0xc84.fyi/blog/lambda-calculus.html)
-
-https://mooofin.github.io/portfolio/blog/shackleton-llvm-gp.html
 
 https://ni5arga.com/blog/posts/hacking-cbse/
 

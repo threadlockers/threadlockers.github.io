@@ -95,17 +95,17 @@
     "published": "2026-10-09",
     "source": "https://karansaini.com/mmi-android/"
   },
-  "https://mooofin.github.io/portfolio/blog/risc-v-hypervisor.html": {
+  "https://mooofin.github.io/portfolio/blog/s4nct1m0ny.html": {
     "checked": "2026-12-16",
-    "evidence": "Article JSON-LD datePublished: 2026-11-21.",
-    "published": "2026-11-21",
-    "source": "https://mooofin.github.io/portfolio/blog/risc-v-hypervisor.html"
+    "evidence": "JSON-LD datePublished: 2026-06-26.",
+    "published": "2026-06-26",
+    "source": "https://mooofin.github.io/portfolio/blog/s4nct1m0ny.html"
   },
-  "https://mooofin.github.io/portfolio/blog/shackleton-llvm-gp.html": {
+  "https://mooofin.github.io/portfolio/blog/vehguard.html": {
     "checked": "2026-12-16",
-    "evidence": "Article JSON-LD datePublished: 2026-05-30.",
-    "published": "2026-05-30",
-    "source": "https://mooofin.github.io/portfolio/blog/shackleton-llvm-gp.html"
+    "evidence": "JSON-LD datePublished: 2026-08-01.",
+    "published": "2026-08-01",
+    "source": "https://mooofin.github.io/portfolio/blog/vehguard.html"
   },
   "https://mukesh.0xc84.fyi/blog/lambda-calculus.html": {
     "checked": "2026-12-16",
@@ -228,18 +228,6 @@
     "evidence": "article:published_time: 2026-08-17.",
     "published": "2026-08-17",
     "source": "https://www.anishfn.ink/writing/the-watermark-hiding-inside-claude-s-words"
-  },
-  "https://www.axisspri.me/plasma/blog/jaam_solver_gauntlet_blog_draft_updated": {
-    "checked": "2026-12-16",
-    "evidence": "article:published_time: 2026-09-30.",
-    "published": "2026-09-30",
-    "source": "https://www.axisspri.me/plasma/blog/jaam_solver_gauntlet_blog_draft_updated"
-  },
-  "https://www.axisspri.me/plasma/blog/my-journey-with-the-dell-venue-7-native-linux": {
-    "checked": "2026-12-16",
-    "evidence": "article:published_time: 2026-10-05.",
-    "published": "2026-10-05",
-    "source": "https://www.axisspri.me/plasma/blog/my-journey-with-the-dell-venue-7-native-linux"
   },
   "https://www.lesswrong.com/posts/T64JQFZ5NwSzx4mJu/unsupervised-discovery-of-steering-vectors": {
     "checked": "2026-12-16",
