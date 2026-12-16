@@ -30,7 +30,6 @@ figure { width: 100%; max-width: 100%; margin: 1.5em 0; }
 img { display: block; max-width: 100%; height: auto; }
 figure img { width: 100%; }
 figcaption { margin-top: .4em; color: #767a82; font-size: .9em; font-style: italic; }
-#blogroll li { margin-bottom: .65em; }
 @media (max-width: 480px) {
   body { font-size: 17px; padding: 4em 1.25em 6em; }
   #blogroll { padding-inline-start: 1.5em; }
